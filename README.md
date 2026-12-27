@@ -1,30 +1,14 @@
-# Hangman Game
+# Hangman Game — Jeu du pendu (Python)
 
-Un jeu du pendu simple écrit en Python.
+## État du projet
 
-## Installation
+⚠️ **Projet non déposé / à compléter** : ce dépôt ne contient pour l'instant
+que ce README et la licence. Le code du jeu du pendu (un `main.py` en Python)
+n'a jamais été poussé ici — il n'y a donc rien à installer ni à exécuter pour
+le moment.
 
-1. Assurez-vous d'avoir Python installé sur votre ordinateur.
-2. Clonez ce dépôt : https://github.com/elhadji4/hangman-game.git
-
-3. Accédez au répertoire du projet : https://github.com/elhadji4/hangman-game/tree/master
-
-
-
-## Utilisation
-
-Pour jouer au jeu du pendu, exécutez le fichier `main.py` en utilisant Python :
-
-
-
-## Exemples
-
-![Capture d'écran du jeu Hangman](![screenshoot_game](https://github.com/elhadji4/hangman-game/assets/113442999/38b411a1-456e-4ed4-ab45-7406557e5f8b)
-)
-
-## Contributions
-
-Les contributions sous forme de suggestions, de rapports de bogues ou de pull requests sont les bienvenues. Veuillez ouvrir une issue pour discuter des changements majeurs que vous souhaitez apporter.
+Le dépôt est conservé comme emplacement réservé pour ce projet d'exercice ;
+le sort du dépôt (dépôt du code, archivage ou suppression) reste à décider.
 
 ## Licence
 
